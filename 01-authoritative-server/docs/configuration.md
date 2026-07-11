@@ -33,6 +33,12 @@ network:
 
 ![Static IP Configuration](images/01-static-ip-configuration.png)
 
+Apply the configuration:
+
+```bash
+sudo netplan apply
+```
+
 ## 2. DNS Zone and Record Creation
 
 ### Define the zone
