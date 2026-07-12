@@ -1,4 +1,4 @@
-# BIND9 Configuration
+# Authoritative DNS Configuration
 
 Configure a static IP address for the DNS server, create a DNS zone with address records, and point a client device to the new server.
 
@@ -88,7 +88,25 @@ router IN A 192.168.8.1
 
 ![DNS Zone and Record Creation](images/02-dns-zone-and-record-creation.png)
 
-## 3. Update Preferred DNS Server (Client)
+## 3. Apply and Restart Services
+
+Restart the BIND9 service so the new zone configuration takes effect:
+
+```bash
+sudo systemctl restart bind9
+```
+
+Verify that the service is running:
+
+```bash
+sudo systemctl status bind9
+```
+
+Confirm the output shows `Active: active (running)`.
+
+![Apply and Restart Services](images/03-bind9-service-restart.png)
+
+## 4. Update Preferred DNS Server (Client)
 
 On the client device (Windows), set the preferred DNS server to the Ubuntu server's static IP address configured above:
 
