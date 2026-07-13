@@ -69,6 +69,7 @@ homelab-dns-server/
 │           └── 06-successful-resolution.png
 ├── common/
 │   └── installation.md
+├── LICENSE
 └── README.md
 ```
 
